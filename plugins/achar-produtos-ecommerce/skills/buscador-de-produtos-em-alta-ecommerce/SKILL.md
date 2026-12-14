@@ -25,7 +25,14 @@ Confira os itens abaixo **na ordem**. Se faltar algum, **pare**, explique ao alu
 | 2 | **Conta na MediaScalers** aprovada e logada | Abrir https://admin.mediascalers.com e ver se aparece o painel (menu com "Painel", "Minhas Ofertas", "Fundo quente do funil"). Se aparecer tela de login, não está logado | Se não tem conta: explicar que precisa criar uma e que você está enviando **um link especial do Bruno Matos, que facilita a aprovação da conta**: https://www.mediascalers.vip/brunomatos/ . Criar a conta por esse link e aguardar a aprovação. Se tem conta: fazer login nessa aba. **Nunca digite a senha pela pessoa.** |
 | 3 | **Extensão Glimpse** instalada e com conta | Abrir o Google Trends e ver se aparece "GLIMPSE" com um botão de ligar e desligar no topo e o contador "X/10 searches left" | Instalar em https://chromewebstore.google.com/detail/glimpse-%E2%80%93-google-trends-s/ocmojhiloccgbpjnkeiooioedaklapap , clicar em "Usar no Chrome" e criar a conta gratuita (dá 10 créditos por mês). |
 
-Se a Glimpse estiver com **0 créditos**, avise o aluno e quando renova. Nesse caso, siga só com o gráfico do Google Trends e deixe claro na ficha que o volume não foi consultado.
+**Verificação da Glimpse (obrigatória, antes do Passo 1):**
+
+1. Abra `https://trends.google.com/trends/` (página inicial, sem pesquisar nada) e espere carregar.
+2. Tire um print e confira com os próprios olhos se aparece, no topo à direita, a palavra **"GLIMPSE"** com o botão de ligar e desligar e o contador de pesquisas.
+3. **Se não aparecer, a extensão não está instalada (ou está desativada). PARE aqui.** Não abra a MediaScalers, não pesquise nenhum produto e não comece a análise. Mande o link de instalação, explique os passos e espere o aluno dizer que terminou. Depois recarregue o Google Trends e confira de novo. Só siga quando o botão aparecer.
+4. Nunca suponha que a extensão está instalada porque estava numa conversa anterior. Confira em **toda** conversa nova.
+
+Extensão **não instalada** é diferente de extensão **sem créditos**. Sem a extensão, a análise não começa, de jeito nenhum. Só quando ela está instalada e mostra **0 créditos** é que você avisa o aluno e quando renova, segue só com o gráfico do Google Trends e deixa claro no resumo que o volume não foi consultado.
 
 ## Regras de trabalho
 
