@@ -1,7 +1,17 @@
 # Habilidades do Bruno Matos
 
-## Buscador de produtos em alta - Ecommerce
+## Operação E-commerce
 
-O Claude analisa os produtos da MediaScalers no seu navegador e entrega o produto com maior potencial para anunciar como afiliado.
+Um pacote só com as 4 habilidades:
 
-Para instalar: no Claude, vá em **Plugins > Adicionar > Adicionar marketplace > Adicionar de um repositório** e cole o link deste repositório.
+- **Operação completa - Ecommerce:** faz tudo com um único pedido. Acha o produto, cria e publica a página no seu domínio e cria a campanha no Google Ads (pausada, até você mandar ativar).
+- **Buscador de produtos em alta - Ecommerce:** acha os produtos da MediaScalers com mais potencial.
+- **Criador de página - Ecommerce:** cria e publica a página do produto na sua Hostinger.
+- **Criador de anúncios - Ecommerce:** cria a campanha de pesquisa no seu Google Ads e acompanha os resultados.
+
+## Como instalar (um arquivo só)
+
+1. Baixe o arquivo [operacao-ecommerce.plugin](https://github.com/brunobom/habilidades-bruno-matos/raw/main/operacao-ecommerce.plugin).
+2. No Claude, abra **Plugins** > **Adicionar** > **Fazer upload de plugin**, escolha o arquivo e clique em **Fazer upload**.
+
+As 4 habilidades já entram instaladas.
