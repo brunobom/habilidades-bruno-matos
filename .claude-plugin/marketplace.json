@@ -1,0 +1,17 @@
+{
+  "name": "bruno-matos",
+  "owner": {
+    "name": "Bruno Matos"
+  },
+  "metadata": {
+    "description": "Habilidades do Bruno Matos para afiliados."
+  },
+  "plugins": [
+    {
+      "name": "achar-produtos-ecommerce",
+      "source": "./plugins/achar-produtos-ecommerce",
+      "description": "Acha e analisa produtos de e-commerce para vender como afiliado na MediaScalers, com Google Trends e volume de pesquisa.",
+      "version": "1.0.0"
+    }
+  ]
+}
