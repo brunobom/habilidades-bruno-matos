@@ -1,6 +1,6 @@
 # Habilidades do Bruno Matos
 
-## Achar Produtos de E-commerce
+## Buscador de produtos em alta - Ecommerce
 
 O Claude analisa os produtos da MediaScalers no seu navegador e entrega o produto com maior potencial para anunciar como afiliado.
 
