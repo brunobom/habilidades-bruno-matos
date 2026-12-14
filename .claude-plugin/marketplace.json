@@ -11,7 +11,7 @@
       "name": "achar-produtos-ecommerce",
       "source": "./plugins/achar-produtos-ecommerce",
       "description": "Acha e analisa produtos de e-commerce para vender como afiliado na MediaScalers, com Google Trends e volume de pesquisa.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "displayName": "Buscador de produtos em alta - Ecommerce"
     }
   ]
