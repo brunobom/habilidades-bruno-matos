@@ -8,11 +8,11 @@
   },
   "plugins": [
     {
-      "name": "achar-produtos-ecommerce",
-      "source": "./plugins/achar-produtos-ecommerce",
-      "description": "Acha e analisa produtos de e-commerce para vender como afiliado na MediaScalers, com Google Trends e volume de pesquisa.",
-      "version": "1.0.3",
-      "displayName": "Buscador de produtos em alta - Ecommerce"
+      "name": "operacao-ecommerce",
+      "source": "./plugins/operacao-ecommerce",
+      "description": "As 4 habilidades de afiliado de e-commerce da MediaScalers num pacote só: Buscador de produtos em alta, Criador de página, Criador de anúncios e Operação completa, que faz tudo com um único pedido.",
+      "version": "2.0.0",
+      "displayName": "Operação E-commerce - Bruno Matos"
     }
   ]
 }
