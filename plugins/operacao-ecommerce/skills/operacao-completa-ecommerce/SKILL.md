@@ -47,7 +47,7 @@ Avise em uma frase como vai ser: "Semeador, vou achar os produtos com mais poten
 ## Etapa 1: produto (Buscador)
 
 1. Abrir a habilidade **buscador-de-produtos-em-alta-ecommerce** e seguir todos os passos dela (o Passo 0 já foi adiantado na Etapa 0: só conferir a Glimpse).
-2. Entregar o resumo dela com os produtos de maior potencial e **esperar o semeador escolher e confirmar** o produto e o país. Se ele pedir mais produtos, analisar mais, como a habilidade explica.
+2. Entregar o resumo dela com os **3 cenários de volume** (maior, médio e menor) e **esperar o semeador escolher e confirmar** o produto e o país. Se ele já disse o orçamento na Etapa 0, indique qual cenário combina com esse valor (a escolha continua sendo dele). Se ele pedir mais produtos, analisar mais, como a habilidade explica.
 3. **A confirmação do produto vale como autorização para:** candidatar-se à oferta na MediaScalers (Aplicar), criar e publicar a página no subdomínio do produto e montar a campanha até a tela de publicar. Diga isso ao semeador junto com a pergunta de confirmação, para ele saber o que vai acontecer.
 4. **Oferta não aprovada:** clicar em **Aplicar**. Se ficar pendente, orientar o semeador a falar com o gerente de conta da MediaScalers, salvar a ficha e parar: "Quando a oferta for aprovada, me diga 'continua' que eu sigo da página." A operação não segue sem aprovação, porque o link de afiliado depende dela.
 
