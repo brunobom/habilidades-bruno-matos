@@ -74,7 +74,7 @@ Antes de **toda** navegação ou troca de filtro no Google Trends, confira se a 
    - **Pagamento:** quanto o afiliado ganha por venda (CPA, em dólar).
    - **Criado:** data no formato americano (mês/dia/ano). 10/10/2025 é 10 de outubro de 2025.
 4. **Filtro de qualidade:** descartar também produtos que prometem tratar doença ou problema de saúde (ex.: óleo para fungo de unha), mesmo dentro de Ecommerce. A ideia é vender produto que realmente entrega o que promete e deixa o cliente satisfeito.
-5. Separar de **3 a 5 candidatos** para analisar.
+5. Separar de **6 a 8 candidatos** para analisar. São mais que 3 porque a entrega final traz **3 cenários de volume** (maior, médio e menor) e parte dos candidatos vai cair nos filtros.
 
 **Dica de leitura:** a tabela de ofertas fica num quadro dentro do painel e não dá para copiar o texto dela. Leia por imagem, rolando **pouco de cada vez** (2 movimentos da rolagem), para não pular linhas. O filtro "Categorias" pode não abrir pela automação; se não abrir, filtre lendo a coluna Categoria.
 
@@ -129,11 +129,25 @@ Abra direto `https://admin.mediascalers.com/offers/ID` (troque ID pelo número d
 
 ## Passo 5: decidir
 
-- Comparar os candidatos usando **as duas medidas juntas**:
+- Avalie cada candidato usando **as duas medidas juntas**:
   - **Gráfico (tendência):** mostra se o produto está em alta agora.
   - **Volume de buscas (Glimpse):** mostra quantas pessoas procuram o produto. O gráfico é relativo: um produto pode estar "só" em 50 e mesmo assim ter muitas buscas, o que é ótimo. Já um gráfico bonito com poucas buscas tem pouco espaço para vender.
-- Preferir o produto com **tendência boa e maior volume**. Na dúvida entre dois, o volume desempata.
+- **Só entra na escolha quem passou em tudo:** categoria Ecommerce, filtro de qualidade, canais permitidos, tendência "Em alta" ou "Bom" e pelo menos um país válido. Produto "Fraco" ou "Sem procura" não entra em nenhum cenário.
 - A escolha é pelos dados, **não pela posição na lista**.
+
+**Os 3 cenários de volume (orçamento):**
+
+Entre os aprovados, ordene pelo **volume de pesquisa no Google no país recomendado** e escolha **um produto para cada cenário**:
+
+| Cenário | Qual produto | Para quem |
+|---|---|---|
+| **Maior volume** | O de mais buscas no mês | Quem tem **mais orçamento**: muita gente procurando, dá para investir mais por dia sem esgotar as buscas. Costuma ter mais concorrência. |
+| **Volume médio** | O do meio | Quem tem **orçamento médio**: equilíbrio entre procura e investimento. |
+| **Menor volume** | O de menos buscas, mas ainda com tendência boa | Quem tem **pouco orçamento**: menos buscas, então gasta menos por dia para testar. Costuma ter menos concorrência. |
+
+- Os cenários são **relativos aos produtos analisados**, não a números fixos. Mas os 3 precisam ter volumes **claramente diferentes**. Se dois ficarem parecidos, procure outro candidato para separar os cenários.
+- Se não sobrarem 3 produtos aprovados, analise mais candidatos da lista (mesmos filtros) até completar. Se mesmo assim faltar, entregue os cenários que tiver e diga qual ficou faltando e por quê. Nunca rebaixe um produto ruim só para preencher um cenário.
+- **Orçamento de referência de cada cenário:** o método usa cerca de **10% da comissão por dia**. No cenário de maior volume, o produto aguenta subir esse valor depois que vender. No de menor volume, mantenha perto de 10% (mais que isso, o Google não acha buscas para gastar).
 
 **Oportunidade de produto novo em subida:**
 
@@ -160,17 +174,23 @@ Faça toda a análise em silêncio e entregue **só o resumo final**, curto e di
 ```
 ANÁLISE DE PRODUTOS - [DD/MM/AAAA]
 
-✅ PRODUTO COM MAIOR POTENCIAL: [nome] (ID [número])
+Escolha pelo seu orçamento:
+
+💰💰💰 MAIOR VOLUME (para mais orçamento): [nome] (ID [número])
 Paga por venda: US$ [valor]
 Onde anunciar: [países, começando pelo mais forte]
 Volume de pesquisa no Google agora: [nº] buscas no último mês, [subindo/caindo X%] na última semana
-Por que anunciar:
-- [motivo com número: tendência, ex.: "buscas subindo forte na última semana"]
-- [motivo com número: volume, ex.: "10 mil buscas no mês no Google"]
-- [motivo: oferta permite anunciar no nome da marca e no Google Ads / já aprovada]
-Ponto de atenção: [risco real, se houver, ex.: "nos EUA a procura está caindo"]
+Orçamento sugerido para começar: [moeda] [≈ 10% da comissão] por dia, podendo subir depois que vender
+Por que anunciar: [1 ou 2 motivos com número]
+Ponto de atenção: [risco real, ex.: "mais concorrência por ser conhecido"]
 
-🚀 OPORTUNIDADE: PRODUTO NOVO EM SUBIDA: [nome] (ID [número])  ← só se existir
+💰💰 VOLUME MÉDIO (para orçamento médio): [nome] (ID [número])
+[mesmos campos]
+
+💰 MENOR VOLUME (para menos orçamento): [nome] (ID [número])
+[mesmos campos; orçamento perto de 10% da comissão]
+
+🚀 OPORTUNIDADE: PRODUTO NOVO EM SUBIDA: [nome] (ID [número])  ← só se existir e não for um dos 3 acima
 Paga por venda: US$ [valor]
 Por que é oportunidade: [ex.: "oferta lançada em 11/11/2026; buscas começaram há 2 semanas e subiram X% na última semana"]
 Volume de pesquisa no Google agora: [nº] buscas no último mês, [subindo X%] na última semana
@@ -179,19 +199,20 @@ Risco: volume ainda pequeno e a subida pode não se manter.
 
 ❌ POR QUE NÃO OS OUTROS:
 - [produto]: [motivo em 1 linha, com número]
-- [produto]: [motivo em 1 linha, com número]
 - ...
 ```
 
-Se nenhum produto estiver bom de verdade, diga isso com clareza no lugar do ✅ e indique o "menos ruim" como opção de teste com cuidado.
+Se o produto novo em subida for um dos 3 cenários, não repita o bloco 🚀: marque no cenário dele "(produto novo em subida)".
+
+Se nenhum produto estiver bom de verdade, diga isso com clareza no lugar dos cenários e indique o "menos ruim" como opção de teste com cuidado.
 
 **Sempre termine perguntando:**
 
-> Quer que eu analise mais 5 produtos para comparar, ou prefere seguir com o [produto com maior potencial]?
+> Qual dos 3 combina mais com o seu orçamento? Ou quer que eu analise mais 5 produtos para comparar?
 
-Se houver oportunidade de produto novo, inclua-a na pergunta: "...ou prefere seguir com o [produto com maior potencial] ou com a oportunidade [produto novo]?"
+Se houver oportunidade de produto novo fora dos 3, inclua-a na pergunta.
 
-- Se a pessoa pedir **mais 5 produtos**: volte à lista da MediaScalers, pegue os **próximos 5 candidatos ainda não analisados** (mesmos filtros do Passo 1), faça todos os passos de novo e entregue um novo resumo que compare o melhor da rodada anterior com os novos. Repita quantas vezes ela quiser.
+- Se a pessoa pedir **mais 5 produtos**: volte à lista da MediaScalers, pegue os **próximos 5 candidatos ainda não analisados** (mesmos filtros do Passo 1), faça todos os passos de novo e entregue um novo resumo com os 3 cenários, comparando os produtos da rodada anterior com os novos (cada cenário fica com o melhor dos dois). Repita quantas vezes ela quiser.
 - Se a pessoa quiser **seguir com o produto**: se a oferta não estiver aprovada, peça autorização para clicar em **Aplicar** e oriente a falar com o gerente de conta. Se já estiver aprovada, avise que o produto está pronto para ser anunciado.
 
 **Dentro da operação completa** (quando esta habilidade foi chamada pela **Operação completa - Ecommerce**): na pergunta final, avise que, confirmando o produto, você vai se candidatar à oferta, criar e publicar a página e montar a campanha, parando só antes de publicar a campanha. Depois da confirmação, entregue a ficha abaixo e siga direto para a próxima etapa, sem esperar outro comando:
@@ -201,4 +222,5 @@ PRODUTO CONFIRMADO - [DD/MM/AAAA]
 Produto: [nome] (ID [n]) | País: [país]
 Comissão: US$ [valor] | Oferta: [aprovada / pendente]
 Volume de pesquisa no Google: [nº] buscas no último mês no país
+Cenário: [maior / médio / menor volume]
 ```
