@@ -7,6 +7,7 @@ dados.json (exemplo):
   "conta": "841-211-6668",
   "campanha": "FizzClean - AU - CPA US$60",
   "orcamento": "35.00",
+  "cpa_desejado": "42.00",
   "idioma": "en",
   "local": "Australia",
   "grupo": "FizzClean",
@@ -19,7 +20,7 @@ dados.json (exemplo):
 }
 
 A campanha sai sempre PAUSADA, só na Rede de Pesquisa, com Maximizar conversões
-e correspondência de frase. Sitelinks, frases de destaque, promoção e preço não
+e CPA desejado (70% da comissão, na moeda da conta) e correspondência de frase. Sitelinks, frases de destaque, promoção e preço não
 entram pela planilha: são ligados depois, editando o anúncio.
 """
 import csv
@@ -56,6 +57,11 @@ def conferir(d):
     erros += [f'descrição com mais de 90 caracteres: {t}' for t in d['descricoes'] if len(t) > 90]
     erros += [f'caminho com mais de 15 caracteres: {c}'
               for c in (d.get('caminho1', ''), d.get('caminho2', '')) if len(c) > 15]
+    try:
+        if float(str(d.get('cpa_desejado', '')).replace(',', '.')) <= 0:
+            raise ValueError
+    except ValueError:
+        erros.append('falta o cpa_desejado (70% da comissão, na moeda da conta)')
     if erros:
         sys.exit('Corrigir antes de subir:\n- ' + '\n- '.join(erros))
 
@@ -67,7 +73,8 @@ def main(entrada, saida):
     linhas = [
         {**base, 'Row Type': 'Campaign', 'Campaign status': 'Paused', 'Campaign type': 'Search',
          'Networks': 'Google search', 'Budget': d['orcamento'], 'Budget type': 'Daily',
-         'Bid strategy type': 'Maximize Conversions', 'Language': d['idioma'],
+         'Bid strategy type': 'Maximize Conversions',
+         'Target CPA': str(d['cpa_desejado']).replace(',', '.'), 'Language': d['idioma'],
          'Location': d['local'], 'EU political ads': 'No'},
         {**base, 'Row Type': 'Ad group', 'Ad group status': 'Enabled', 'Ad group': d['grupo']},
     ]
