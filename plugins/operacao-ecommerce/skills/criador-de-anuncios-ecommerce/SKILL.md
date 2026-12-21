@@ -7,7 +7,7 @@ description: Cria e publica, no Google Ads do aluno, a campanha de pesquisa para
 
 Você cria, **pelo aluno**, a campanha de **Pesquisa** no Google Ads para 1 produto de e-commerce da MediaScalers em 1 país, usando o navegador do aluno. O aluno só faz login, confirma a identidade quando o Google pedir e autoriza ativar.
 
-**Método:** anúncio só para quem pesquisa o **nome exato do produto** (correspondência de frase, entre aspas). Sem Display, sem parceiros de pesquisa, sem IA Max, sem seguir recomendações do Google. Anúncio completo (títulos, descrições, sitelinks, frases, promoção, preço). O anúncio leva para a **página ponte** do aluno, **nunca** direto para o link de afiliado (o Google reprova). Orçamento de cerca de 10% da comissão por dia e teste de no máximo 1 comissão de gasto.
+**Método:** anúncio só para quem pesquisa o **nome exato do produto** (correspondência de frase, entre aspas). Sem Display, sem parceiros de pesquisa, sem IA Max, sem seguir recomendações do Google. Anúncio completo (títulos, descrições, sitelinks, frases, promoção, preço). O anúncio leva para a **página ponte** do aluno, **nunca** direto para o link de afiliado (o Google reprova). Lance **Maximizar conversões com CPA desejado de 70% da comissão**. Orçamento de cerca de 10% da comissão por dia e teste de no máximo 1 comissão de gasto.
 
 Fale em português do Brasil, simples. **Chame o aluno de "semeador".** Traduza termos em inglês. Nunca cite aula, curso ou "como foi ensinado".
 
@@ -42,6 +42,7 @@ Reaproveite produto, ID e país da conversa. Pergunte, **numa mensagem só**, **
 2. **Checkout no país** (gerar o link do país e ir até o botão de compra): **moeda** (C$ = CAD, A$ = AUD, £ = GBP, € = EUR), preço por pacote, desconto de cada um, **maior desconto**, garantia, frete e 3 a 5 características reais. Se a página promete desconto maior que o checkout, use o **do checkout**. Se só aparecer "$", use a moeda do país e avise no resumo.
 3. **Página ponte:** é a URL final de tudo (sitelinks com `#1` a `#4` no fim).
 4. **Idioma** do país. Você escreve; o aluno não precisa saber.
+5. **CPA desejado = 70% da comissão.** Ex.: comissão de US$ 60 dá CPA desejado de US$ 42. Se a conta do Google Ads não for em dólar, converta pela cotação do dia (pesquisar no Google "1 USD to BRL", ou a moeda da conta) e arredonde para 2 casas. Mostre o cálculo no resumo.
 
 ## Passo 2: palavras-chave
 
@@ -70,12 +71,12 @@ Troque nome, desconto [X], garantia [N] e frete pelos dados reais. Tire o que o 
 
 ## Passo 4: criar a campanha por planilha (já pausada)
 
-1. Montar `dados.json` (modelo no topo de `scripts/gerar_planilha_google_ads.py`) com conta, nome `[Produto] - [País] - CPA US$[comissão]`, orçamento por dia na moeda da conta, idioma (`en`), local em inglês (ex.: `Australia`), grupo, URL final, caminhos, palavras-chave, 15 títulos e 4 descrições. Rodar `python3 scripts/gerar_planilha_google_ads.py dados.json campanha.csv` (confere os limites).
+1. Montar `dados.json` (modelo no topo de `scripts/gerar_planilha_google_ads.py`) com conta, nome `[Produto] - [País] - CPA US$[comissão]`, orçamento por dia na moeda da conta, **CPA desejado** (`cpa_desejado`, na moeda da conta), idioma (`en`), local em inglês (ex.: `Australia`), grupo, URL final, caminhos, palavras-chave, 15 títulos e 4 descrições. Rodar `python3 scripts/gerar_planilha_google_ads.py dados.json campanha.csv` (confere os limites).
 2. Google Ads da conta escolhida > **Ferramentas > Ações em massa > Uploads** > **+** > Selecionar origem: **Fazer upload de um arquivo**.
 3. Anexar sem abrir a janela do sistema: rodar por JS um ajuste em `HTMLInputElement.prototype.click` que, para `type=file`, só põe o campo na página. Depois clicar em "Selecione um arquivo do computador", achar o campo pela leitura da página e enviar o CSV.
 4. **Visualizar** e esperar "N alterações válidas" (6 com 3 palavras-chave). Travou ou apareceu "Nova versão disponível": **Atualizar** (nesta tela pode). A visualização continua em "Ações pendentes".
 5. **Aplicar.** "Concluído(a) com erros, 1 verificação obrigatória" não impede. **Não clicar em "Verificar"** (dispara outro envio). Envio parado em 0% "Sem alterações": **Interromper**.
-6. Conferir: campanha **Pausada**, orçamento, Maximizar conversões, palavras-chave em frase, anúncio com 15 títulos.
+6. Conferir: campanha **Pausada**, orçamento, **Maximizar conversões com CPA desejado** no valor calculado (Configurações > Lances), palavras-chave em frase, anúncio com 15 títulos. Se o CPA desejado não tiver entrado, abrir Configurações > Lances, marcar **"Definir um custo por ação desejado"**, digitar o valor e Salvar.
 7. **Ajustes que a planilha não faz:**
    - **Configurações > Locais > Opções de local:** marcar **Presença** e Salvar.
    - **Recursos:** em Anúncios, lápis do anúncio > ligar pela **Biblioteca de recursos** os 4 sitelinks com a URL do produto, as frases, a promoção e o preço (marcar as caixas por JS; clicar no cartão abre a edição) > **Salvar anúncio**. Se ainda não existem na conta, criar com **Criar** (rota manual, itens 8 a 11).
@@ -94,6 +95,7 @@ País: [país] (Presença) | Idioma: [idioma] | Moeda dos recursos: [código]
 Palavras-chave: "[...]", "[...]"
 Página do anúncio: [URL]
 Oferta usada: até [X]% off, garantia de [N] dias, frete [...]
+Lance: Maximizar conversões com CPA desejado de [moeda] [valor] (70% da comissão de US$ [valor][, cotação usada: X])
 Orçamento: [moeda] [valor] por dia ([escolhido pelo aluno / método ≈ 10% da comissão])
 Limite do teste: até [1 comissão na moeda da conta] de gasto sem venda
 Display e parceiros: desligados | IA Max: desligada
