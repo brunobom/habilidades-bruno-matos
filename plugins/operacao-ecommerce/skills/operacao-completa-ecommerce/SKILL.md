@@ -38,6 +38,8 @@ Faça tudo isto **antes** de começar a análise, para a operação não parar n
 6. **Orçamento:** perguntar: "Qual orçamento por dia você quer na campanha? Se preferir, uso o do método: cerca de 10% da comissão do produto (ex.: comissão de US$ 60 dá uns R$ 35 por dia)." Anotar na ficha o valor ou "método (10% da comissão)", que é calculado depois que o produto for escolhido.
 7. **Glimpse:** a conferência é feita no Passo 0 do Buscador, como lá está escrito.
 
+**Falta alguma conta, domínio ou instalação, ou o semeador está perdido?** Abrir a habilidade **suporte-ao-semeador**, resolver com ele, com calma, e depois voltar para esta etapa. Na Hostinger ele só precisa da hospedagem e do domínio ativo: **não precisa criar site com a IA da Hostinger**.
+
 Se o semeador já disse o país ou o produto no pedido, anote e use. Não pergunte o que ele já disse.
 
 Faça as perguntas do domínio, da conta e do orçamento **numa mensagem só**, para o semeador responder tudo de uma vez.
