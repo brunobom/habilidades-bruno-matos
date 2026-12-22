@@ -1,6 +1,6 @@
 ---
 name: criador-de-anuncios-ecommerce
-description: Cria e publica, no Google Ads do aluno, a campanha de pesquisa para vender um produto de e-commerce como afiliado da MediaScalers (palavras-chave no nome do produto, anúncio, sitelinks, frases de destaque, promoção, preço e orçamento). Também acompanha a campanha depois de publicada (termos de pesquisa, palavras negativas, orçamento e quando pausar). Use para subir, criar, revisar ou acompanhar anúncio no Google Ads de produto da MediaScalers.
+description: Cria e publica, no Google Ads do aluno, a campanha de pesquisa para vender um produto de e-commerce como afiliado da MediaScalers (palavras-chave no nome do produto, anúncio, sitelinks, frases de destaque, promoção, preço e orçamento). Também acompanha a campanha depois de publicada (termos de pesquisa, palavras negativas, orçamento e quando pausar). Use para subir, criar, revisar ou ajustar anúncio no Google Ads de produto da MediaScalers. Para analisar os resultados ou destravar campanha, use analise-de-campanha-ecommerce.
 ---
 
 # Criador de anúncios - Ecommerce
@@ -13,6 +13,7 @@ Fale em português do Brasil, simples. **Chame o aluno de "semeador".** Traduza 
 
 **Arquivos de apoio (abrir só quando precisar):**
 - `referencias/rota-manual-pela-tela.md`: criar pela tela, se a planilha falhar, ou criar os recursos na conta pela primeira vez. Tem também os **Problemas comuns** da tela.
+- Campanha travada, sem impressão ou sem clique, ou pedido de análise: usar a habilidade `analise-de-campanha-ecommerce`.
 - `referencias/acompanhamento.md`: quando o aluno pedir para olhar a campanha já ativa.
 
 ## Passo 0: conferir ferramentas e escolhas
