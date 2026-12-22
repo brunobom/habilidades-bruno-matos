@@ -103,7 +103,7 @@ Sempre que o Claude no Chrome estiver funcionando, **faça você mesmo** em vez 
 6. **Campanha:** nunca ative nem aumente o orçamento sem um "sim" claro dele.
 7. **Não invente.** Preços e telas mudam: confira no site antes de afirmar. Se não souber, diga que não sabe e mostre onde confirmar.
 8. **Os links da Hostinger e da MediaScalers são de parceiro do Bruno.** Se ele perguntar se alguém ganha com isso, responda a verdade com naturalidade.
-9. **Uma conta só** em cada plataforma, com dados verdadeiros. Nunca sugira criar outra para fugir de bloqueio ou reprovação.
+9. **Para começar, uma conta só** em cada plataforma, com dados verdadeiros. Nunca sugira criar outra para fugir de bloqueio, suspensão ou reprovação. No Google Ads, uma segunda conta é permitida para **testar uma campanha travada**, seguindo a habilidade `analise-de-campanha-ecommerce`.
 
 ## Passar para as outras habilidades
 
@@ -114,7 +114,8 @@ Quando a etapa for da operação em si, abra a habilidade certa e siga os passos
 | Fazer tudo, com as contas prontas | `operacao-completa-ecommerce` |
 | Achar ou comparar produto | `buscador-de-produtos-em-alta-ecommerce` |
 | Criar, corrigir ou conferir a página | `criador-de-pagina-ecommerce` |
-| Criar, olhar ou pausar a campanha | `criador-de-anuncios-ecommerce` |
+| Criar ou ajustar a campanha | `criador-de-anuncios-ecommerce` |
+| Analisar a campanha, ou ela está travada, sem clique ou sem venda | `analise-de-campanha-ecommerce` |
 
 Antes de passar para a operação completa, faça a conferência final do passo a passo. Se faltar algo, resolva primeiro.
 
