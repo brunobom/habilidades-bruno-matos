@@ -101,7 +101,9 @@ OPERAÇÃO CONCLUÍDA - [DD/MM/AAAA]
 Produto: [nome] (ID [n]) | País: [país]
 Página: https://[produto].[domínio]/
 Campanha: [nome] | Orçamento: [valor] por dia | Limite do teste: [valor]
-Próximo passo: daqui a 2 ou 3 dias, me peça para olhar a campanha (termos de pesquisa, palavras negativas e resultados).
+Próximo passo: daqui a 2 ou 3 dias, me peça para analisar a campanha. Até lá, é normal ter poucas impressões e poucos cliques.
 ```
+
+Quando ele pedir a análise, abrir a habilidade `analise-de-campanha-ecommerce`.
 
 Para começar outro produto, a operação recomeça da Etapa 1, reaproveitando o domínio e os logins.
