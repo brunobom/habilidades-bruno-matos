@@ -74,7 +74,8 @@ As respostas são a base. Adapte ao caso, com calma e com um exemplo.
 | Anúncio reprovado | Ler o motivo, corrigir a página ou o anúncio com a habilidade certa e pedir nova análise |
 | Página não abre | Domínio ou subdomínio novo pode levar um tempo. Esperar uns minutos e recarregar |
 | Anúncio não aparece quando ele pesquisa | Ele está no Brasil, e o anúncio é para outro país. Olhar as impressões no Google Ads. Pedir que não clique no próprio anúncio |
-| Muitos cliques e nenhuma venda | Ver os termos de pesquisa, bloquear os ruins, conferir a página e respeitar o limite do teste |
+| Campanha com zero ou poucas impressões | Abrir `analise-de-campanha-ecommerce` |
+| Cliques e nenhuma venda | Acalmar: em média são uns 20 cliques ou mais para uma venda. Abrir `analise-de-campanha-ecommerce` |
 | O uso do Claude acabou | Esperar o horário de renovação que aparece na tela, voltar e escrever "continua" |
 
 ## Quando ele quer desistir ou está nervoso

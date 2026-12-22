@@ -112,5 +112,5 @@ Tudo certo (etapa 8 de 8): "Semeador, está tudo pronto! Quer que eu comece a op
 - Com pouco dinheiro, sugerir o produto de **menor volume**.
 - Antes de ativar, conferir com ele: a página abre no celular, o botão leva à página oficial do país certo, o país e o orçamento estão certos e a conta do Google Ads é a dele.
 - A campanha nasce **pausada**. Só gasta depois que ele autoriza.
-- Olhar a campanha todo dia. As vendas aparecem no painel da MediaScalers, não no Google Ads.
+- Olhar a campanha todo dia, com `analise-de-campanha-ecommerce`. Travada: esperar 48 horas entre um ajuste e outro. As vendas aparecem no painel da MediaScalers, não no Google Ads.
 - Gastou 1 comissão sem vender: pausar (nunca remover) e testar outro produto.
