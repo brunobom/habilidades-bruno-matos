@@ -2,7 +2,9 @@
 
 Sempre confira o **filtro de data** no topo antes de ler os números (Hoje, Últimos 7 dias, Este mês). Explique as métricas em palavras simples: **impressões** (quantas vezes o anúncio apareceu), **cliques**, **CTR** (porcentagem de quem viu e clicou), **CPC médio** (quanto custa cada clique) e **custo**.
 
-1. **Não rodou em 24 horas** (zero impressões): aumentar o orçamento em pouco (+ R$ 5 a R$ 10) em Campanhas > lápis do Orçamento. Pedir o OK do aluno antes.
+**Análise completa ou campanha travada (zero ou poucas impressões, sem clique, posição no leilão):** usar a habilidade `analise-de-campanha-ecommerce`. Ela manda nesta parte.
+
+1. **Não rodou em 48 horas** (zero impressões): conferir o período e o status das palavras-chave antes de mexer. Se estiverem qualificadas, aumentar um pouco o orçamento (+ R$ 5 a R$ 10) e o CPA desejado, até no máximo a comissão, e esperar mais 48 horas. Pedir o OK do aluno antes.
 2. **Termos de pesquisa (todo dia):** com a campanha selecionada e o período certo, abrir **Insights e relatórios > Termos de pesquisa**. Para cada termo:
    - Quer comprar (nome do produto, "buy", "price", "discount", "order", "official"): manter.
    - Curioso ou fora do produto (ex.: "what is", "how does", "free", outro produto): **negativar**. Ir em **Público-alvo, palavras-chave e conteúdo > Palavras-chave > Palavras-chave negativas** > "+" > adicionar a palavra ruim (ex.: `what`) na campanha > Salvar.
