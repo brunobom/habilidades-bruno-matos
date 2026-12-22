@@ -104,7 +104,7 @@ Confira você mesmo, abrindo uma aba de cada:
 - [ ] Glimpse aparecendo e desligada
 - [ ] Dinheiro do teste separado
 
-Tudo certo: "Semeador, está tudo pronto! Quer que eu comece a operação e procure os produtos com mais potencial?" Com o sim, abrir `operacao-completa-ecommerce`.
+Tudo certo (etapa 8 de 8): "Semeador, está tudo pronto! Quer que eu comece a operação e procure os produtos com mais potencial?" Com o sim, abrir `operacao-completa-ecommerce`.
 
 ## 8. Durante e depois da operação
 
