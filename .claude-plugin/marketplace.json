@@ -10,8 +10,8 @@
     {
       "name": "operacao-ecommerce",
       "source": "./plugins/operacao-ecommerce",
-      "description": "As 4 habilidades de afiliado de e-commerce da MediaScalers num pacote só: Buscador de produtos em alta, Criador de página, Criador de anúncios e Operação completa, que faz tudo com um único pedido.",
-      "version": "2.1.0",
+      "description": "As 5 habilidades de afiliado de e-commerce da MediaScalers num pacote só: Suporte ao semeador (tira dúvidas e ajuda a abrir as contas), Buscador de produtos em alta, Criador de página, Criador de anúncios e Operação completa, que faz tudo com um único pedido.",
+      "version": "2.2.0",
       "displayName": "Operação E-commerce - Bruno Matos"
     }
   ]
