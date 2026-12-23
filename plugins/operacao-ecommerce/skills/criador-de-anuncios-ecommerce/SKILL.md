@@ -12,7 +12,7 @@ Você cria, **pelo aluno**, a campanha de **Pesquisa** no Google Ads para 1 prod
 Fale em português do Brasil, simples. **Chame o aluno de "semeador".** Traduza termos em inglês. Nunca cite aula, curso ou "como foi ensinado".
 
 **Arquivos de apoio (abrir só quando precisar):**
-- `referencias/rota-manual-pela-tela.md`: criar pela tela, se a planilha falhar, ou criar os recursos na conta pela primeira vez. Tem também os **Problemas comuns** da tela.
+- `referencias/rota-manual-pela-tela.md`: detalhes de cada recurso (itens 8 a 11), usados no Passo 4B, e o caminho completo pela tela, se a planilha falhar. Tem também os **Problemas comuns** da tela.
 - Campanha travada, sem impressão ou sem clique, ou pedido de análise: usar a habilidade `analise-de-campanha-ecommerce`.
 - `referencias/acompanhamento.md`: quando o aluno pedir para olhar a campanha já ativa.
 
@@ -32,7 +32,7 @@ Reaproveite produto, ID e país da conversa. Pergunte, **numa mensagem só**, **
 - Faça você mesmo. Só peça ao aluno: login, confirmação de identidade, forma de pagamento e o OK para ativar.
 - **Nunca ative a campanha sem o OK do aluno.** Ela é criada **pausada**.
 - **Nunca invente oferta:** preço, desconto, garantia e frete vêm do checkout do país.
-- **Nunca recarregue a página durante a criação da campanha pela tela** (apaga tudo). Travou: **X** no topo > Salvar para depois > reabrir o rascunho. Na tela de Uploads pode atualizar.
+- **Nunca recarregue a página durante a criação da campanha ou do anúncio pela tela** (apaga tudo). Travou: **X** no topo > Salvar para depois > reabrir o rascunho. Na tela de Uploads pode atualizar.
 - Ignore recomendações do Google, "orçamento baixo", "pontuação de otimização", "qualidade do anúncio" e "instalar tag do Google".
 - Confira por **leitura do texto da página** (mais barato). Print só quando algo der errado ou antes de um clique arriscado.
 - Marque caixas e preencha listas de uma vez por script, e confira o resultado no fim de cada grupo.
@@ -70,20 +70,39 @@ Troque nome, desconto [X], garantia [N] e frete pelos dados reais. Tire o que o 
 
 **Promoção:** Desconto percentual máximo de [X]%, item = nome (até 20). **Preços (4):** cabeçalhos pelos pacotes do checkout ("2x [Nome]", "3x [Nome]"...), preço por unidade na moeda do país, descrição "[Y]% Discount".
 
-## Passo 4: criar a campanha por planilha (já pausada)
+## Passo 4: criar a campanha (planilha para a estrutura, tela para o anúncio)
 
-1. Montar `dados.json` (modelo no topo de `scripts/gerar_planilha_google_ads.py`) com conta, nome `[Produto] - [País] - CPA US$[comissão]`, orçamento por dia na moeda da conta, **CPA desejado** (`cpa_desejado`, na moeda da conta), idioma (`en`), local em inglês (ex.: `Australia`), grupo, URL final, caminhos, palavras-chave, 15 títulos e 4 descrições. Rodar `python3 scripts/gerar_planilha_google_ads.py dados.json campanha.csv` (confere os limites).
+A **planilha** cria a campanha pausada, o grupo e as palavras-chave. O **anúncio não vai na planilha**: ele é criado pela tela, já com todos os recursos, e salvo **uma vez só**.
+
+### 4A. Estrutura pela planilha
+
+1. Montar `dados.json` (modelo no topo de `scripts/gerar_planilha_google_ads.py`) com conta, nome `[Produto] - [País] - CPA US$[comissão]`, orçamento por dia na moeda da conta, **CPA desejado** (`cpa_desejado`, na moeda da conta), idioma (ex.: `en`, `de`), local em inglês (ex.: `Australia`), grupo, palavras-chave, caminhos, 15 títulos e 4 descrições. Rodar `python3 scripts/gerar_planilha_google_ads.py dados.json campanha.csv`. O script confere os limites dos textos, mas só coloca a estrutura na planilha.
 2. Google Ads da conta escolhida > **Ferramentas > Ações em massa > Uploads** > **+** > Selecionar origem: **Fazer upload de um arquivo**.
-3. Anexar sem abrir a janela do sistema: rodar por JS um ajuste em `HTMLInputElement.prototype.click` que, para `type=file`, só põe o campo na página. Depois clicar em "Selecione um arquivo do computador", achar o campo pela leitura da página e enviar o CSV.
-4. **Visualizar** e esperar "N alterações válidas" (6 com 3 palavras-chave). Travou ou apareceu "Nova versão disponível": **Atualizar** (nesta tela pode). A visualização continua em "Ações pendentes".
-5. **Aplicar.** "Concluído(a) com erros, 1 verificação obrigatória" não impede. **Não clicar em "Verificar"** (dispara outro envio). Envio parado em 0% "Sem alterações": **Interromper**.
-6. Conferir: campanha **Pausada**, orçamento, **Maximizar conversões com CPA desejado** no valor calculado (Configurações > Lances), palavras-chave em frase, anúncio com 15 títulos. Se o CPA desejado não tiver entrado, abrir Configurações > Lances, marcar **"Definir um custo por ação desejado"**, digitar o valor e Salvar.
-7. **Ajustes que a planilha não faz:**
-   - **Configurações > Locais > Opções de local:** marcar **Presença** e Salvar.
-   - **Recursos:** em Anúncios, lápis do anúncio > ligar pela **Biblioteca de recursos** os 4 sitelinks com a URL do produto, as frases, a promoção e o preço (marcar as caixas por JS; clicar no cartão abre a edição) > **Salvar anúncio**. Se ainda não existem na conta, criar com **Criar** (rota manual, itens 8 a 11).
-   - IA Max, expansão de URL, parceiros e Display já saem desligados.
+3. Anexar sem abrir a janela do sistema: procurar o campo de arquivo na leitura da página e enviar o CSV direto nele. Se o campo não existir ainda, rodar por JS um ajuste em `HTMLInputElement.prototype.click` que, para `type=file`, só põe o campo na página, clicar em "Selecione um arquivo do computador" e então enviar.
+4. **Visualizar** e conferir: **5 alterações com 3 palavras-chave** (campanha + grupo + uma por palavra-chave) e **0 erros**. Com erro, abrir **Mais detalhes**, corrigir e enviar de novo antes de aplicar. Travou ou apareceu "Nova versão disponível": **Atualizar** (nesta tela pode).
+5. **Aplicar** uma vez só. Envio parado em 0% "Sem alterações": **Interromper**.
+6. Abrir **Campanhas** e conferir que a campanha existe **uma vez**, está **Pausada**, com o orçamento, o **CPA desejado** e as palavras-chave em frase. Se terminou "com erros", ver o que faltou nesta lista e criar **só o que faltou** pela tela. **Não clicar em "Verificar"** nem reenviar a planilha inteira (duplica a campanha).
+7. Se o CPA desejado não entrou: Configurações > Lances > **"Definir um custo por ação desejado"** > valor > Salvar.
+8. **Configurações > Locais > Opções de local:** marcar **Presença** > **Salvar**. Em país da União Europeia abre a pergunta sobre anúncios políticos: marcar **Não** > **Aplicar** (sem isso a mudança não é salva). Reabrir e conferir que ficou em Presença.
 
-Se a planilha falhar, usar `referencias/rota-manual-pela-tela.md`.
+IA Max, expansão de URL, parceiros e Display já saem desligados.
+
+### 4B. Anúncio e recursos pela tela, num salvamento só
+
+1. Dentro da campanha: **Anúncios > Criar anúncio > Anúncio responsivo de pesquisa** > escolher o grupo.
+2. Preencher **URL final** (página ponte), os 2 **caminhos**, os **15 títulos** e as **4 descrições**. Fazer por script, um campo por vez: focar, selecionar tudo e inserir o texto (`document.execCommand('insertText')`). No fim, ler todos os campos de volta.
+3. **Fixar** os 6 primeiros títulos: alfinete > **Mostrar apenas na posição 1**. Conferir o "1" nos 6.
+4. **Antes de salvar**, na mesma tela, colocar os recursos (detalhes nos itens 8 a 11 de `referencias/rota-manual-pela-tela.md`):
+   - **Sitelinks (4):** "+" do Sitelink 1, preencher os 4 na mesma janela > **Criar**.
+   - **Mais tipos de recursos > Frases de destaque** > **Nova frase de destaque** > **Salvar** > **Aplicar**.
+   - **Promoções** > **Nova promoção**, no idioma do país > **Salvar** > **Aplicar**.
+   - **Preços**, na moeda do país > **Salvar** > **Aplicar**.
+   - Recursos antigos de outros produtos aparecem nas listas: conferir que **só os novos** ficaram marcados. Se os recursos deste produto, idioma e URL já existem na conta, marcar os existentes em vez de criar de novo.
+5. **Salvar anúncio** uma vez.
+6. **Se aparecer "Confirme sua identidade":** parar. Pedir: "Semeador, na aba do Google Ads, clique em **Tentar novamente** e confirme como o Google pedir. Não recarregue nem feche a página. Depois me escreva 'confirmei'." Nunca confirmar por ele. Quando ele avisar, conferir que os textos continuam na tela e clicar em **Salvar anúncio** de novo.
+7. Conferir: em **Anúncios**, 1 anúncio na campanha; em **Recursos**, os sitelinks, as frases, a promoção e os preços ligados a esta campanha ("Em análise" é normal). O que faltar, completar pelo lápis do anúncio.
+
+Se a planilha não funcionar de jeito nenhum, usar a `referencias/rota-manual-pela-tela.md` do começo ao fim.
 
 ## Passo 5: resumo e ativação
 

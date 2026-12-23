@@ -63,7 +63,7 @@ Avise em uma frase como vai ser: "Semeador, vou achar os produtos com mais poten
 ## Etapa 3: campanha (Criador de anúncios)
 
 1. Abrir a habilidade **criador-de-anuncios-ecommerce** e seguir todos os passos dela, com os dados da ficha. A página ponte é o endereço da Etapa 2. Criar a campanha **na conta do Google Ads escolhida na Etapa 0** e usar **o orçamento escolhido** (se for o do método, calcular 10% da comissão na moeda da conta).
-2. Usar a **rota por planilha** (Passo 4 da habilidade), que já cria a campanha pausada. Se falhar, a rota pela tela (`referencias/rota-manual-pela-tela.md` da habilidade) só publica com o OK do semeador e pausa na hora.
+2. Seguir o **Passo 4 da habilidade**: a planilha cria a campanha pausada, o grupo e as palavras-chave, e o anúncio é criado pela tela junto com os recursos, salvando uma vez só. Se falhar, a rota pela tela (`referencias/rota-manual-pela-tela.md` da habilidade) só publica com o OK do semeador e pausa na hora.
 3. No fim (Passo 5 dela), perguntar se ele quer ativar. Só ativar com o OK.
 
 ## Ficha da operação

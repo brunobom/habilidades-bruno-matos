@@ -19,9 +19,11 @@ dados.json (exemplo):
   "descricoes": ["...4 descrições..."]
 }
 
-A campanha sai sempre PAUSADA, só na Rede de Pesquisa, com Maximizar conversões
-e CPA desejado (70% da comissão, na moeda da conta) e correspondência de frase. Sitelinks, frases de destaque, promoção e preço não
-entram pela planilha: são ligados depois, editando o anúncio.
+A planilha cria só a ESTRUTURA: campanha (sempre PAUSADA, só na Rede de Pesquisa, com
+Maximizar conversões e CPA desejado de 70% da comissão, na moeda da conta), grupo e
+palavras-chave em correspondência de frase. O anúncio NÃO entra na planilha: é criado
+pela tela junto com os recursos (Passo 4B do SKILL.md). Os textos ficam no dados.json
+para o script conferir os limites de caracteres.
 """
 import csv
 import json
@@ -40,11 +42,7 @@ CABECALHO = [
     'Max. CPM', 'Max. CPV', 'Target CPM', 'TrueView target CPV', 'Keyword status',
     'Keyword ID', 'Keyword', 'Type', 'Final URL', 'Mobile final URL', 'Ad status', 'Ad ID',
     'Ad type',
-] + [f'Headline {i}' for i in range(1, 16)] + [f'Description {i}' for i in range(1, 5)] \
-  + [f'Headline {i} position' for i in range(1, 16)] \
-  + [f'Description {i} position' for i in range(1, 5)] + ['Path 1', 'Path 2']
-
-FIXADOS = 6
+]
 
 
 def conferir(d):
@@ -81,21 +79,12 @@ def main(entrada, saida):
     for k in d['palavras_chave']:
         linhas.append({**base, 'Row Type': 'Keyword', 'Keyword status': 'Enabled',
                        'Ad group': d['grupo'], 'Keyword': k, 'Type': 'Phrase match'})
-    anuncio = {**base, 'Row Type': 'Ad', 'Ad status': 'Enabled', 'Ad group': d['grupo'],
-               'Ad type': 'Responsive search ad', 'Final URL': d['url_final'],
-               'Path 1': d.get('caminho1', ''), 'Path 2': d.get('caminho2', '')}
-    for i, t in enumerate(d['titulos'], 1):
-        anuncio[f'Headline {i}'] = t
-        if i <= FIXADOS:
-            anuncio[f'Headline {i} position'] = '1'
-    for i, t in enumerate(d['descricoes'], 1):
-        anuncio[f'Description {i}'] = t
-    linhas.append(anuncio)
     with open(saida, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=CABECALHO)
         w.writeheader()
         w.writerows(linhas)
-    print(f'Planilha pronta: {saida} ({len(linhas)} linhas)')
+    print(f'Planilha pronta: {saida} ({len(linhas)} alterações esperadas na visualização)')
+    print('Textos do anúncio conferidos. Criar o anúncio e os recursos pela tela.')
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # Rota manual: criar a campanha pela tela
 
-Usar só se a rota por planilha (Passo 4 do SKILL.md) falhar, ou para criar na conta, pela primeira vez, os recursos (sitelinks, frases, promoção, preço) usando os itens 8 a 11.
+No caminho normal (Passo 4 do SKILL.md), a planilha cria a estrutura e daqui se usam só os **itens 7 a 11**, para o anúncio e os recursos (sitelinks, frases, promoção, preço). Usar a rota inteira só se a planilha falhar.
 
 **Cuidados na tela:**
 - A tela pode estar em português ou inglês: procure o campo pelo sentido.
